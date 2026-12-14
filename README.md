@@ -62,4 +62,9 @@ a'
 a'*y*a
 ```
 # OUTPUT:
+<img width="1047" height="592" alt="Screenshot 2026-12-13 103923" src="https://github.com/user-attachments/assets/2a95e374-eff6-4fd5-934f-9c03b1f62dd4" />
+<img width="1033" height="677" alt="Screenshot 2026-12-13 103942" src="https://github.com/user-attachments/assets/f95d54f7-68e0-409f-9096-62e0887a91c5" />
+
+
 # RESULT:
+Thus,To develop a program to obtain bus admittance matrix for the given power  system network by singular transformation method is successfully done in matlab and  the output is obtained. 
